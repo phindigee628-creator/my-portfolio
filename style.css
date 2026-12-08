@@ -42,3 +42,6 @@ a { color: #9d4a5b; }
   margin-bottom: 16px;
   background: #fffaf8;
 }
+
+.skills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.skills li { background: #fde8e4; color: #9d4a5b; padding: 4px 12px; border-radius: 999px; font-size: 0.9em; }
