@@ -45,3 +45,14 @@ a { color: #9d4a5b; }
 
 .skills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .skills li { background: #fde8e4; color: #9d4a5b; padding: 4px 12px; border-radius: 999px; font-size: 0.9em; }
+
+.contact-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 4px 8px 4px 0;
+}
+.contact-btn.whatsapp { background: #25d366; color: #0b2e18; }
+.contact-btn.email { background: #9d4a5b; color: white; }
